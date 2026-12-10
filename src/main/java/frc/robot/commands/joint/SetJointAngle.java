@@ -1,4 +1,4 @@
-package frc.robot.commands;
+package frc.robot.commands.joint;
 
 
 import com.spikes2212.command.genericsubsystem.commands.smartmotorcontrollergenericsubsystem.MoveSmartMotorControllerGenericSubsystem;
